@@ -1,0 +1,55 @@
+body{
+    background-color: #FFDDAB;
+    font-family: "Lobster Two", sans-serif;
+    display: flex;
+    flex-direction: column;
+    margin: 50px 50px 0 50px;
+    min-height: 95vh;
+}
+.main{
+    flex: 1 
+}
+.company{
+    color: #5F8B4C;
+    text-align: center;
+    background-color: #FF9A9A;
+    margin: 0;
+}
+.intro{
+    text-align: center;
+    color: #945034;
+    font-size: 3rem;
+}
+.eventpic{
+    height: 200px;
+    float: left;
+    margin: 30px;
+}
+.card{
+    width: 50%;
+    background-color: #FF9A9A;
+    border-radius: 30%;
+}
+.left{
+    float: left;
+}
+.right{
+    float: right;
+}
+img{
+    border-radius: 30%;
+    border: 1px white solid;
+}
+footer{
+    text-align: right;
+}
+
+@media (max-width: 680px){
+    .card{
+        width: 100%;
+        display: block;
+        margin-bottom: 30px;
+        padding: 10px;
+        text-align: justify;
+    }
+}
